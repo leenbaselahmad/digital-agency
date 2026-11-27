@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+.text-color{
+color: #272D38 !important;
+}
+.btn-color{
+    background-color: #8EADD5 !important;
+    span{
+        color: white;
+    }
+}
+
+.bg-color{
+    background-color: #F6F6F6 !important;
+}
+
+
+@media screen and (min-width:992px){
+    .text-lg-uppercase{
+        text-transform: uppercase !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .branding-text a img {
+    transform: rotate(90deg);
+    }
+}
+
+.testimonial-card {
+  background-color: #f3f4f6 !important;
+  min-height: 20rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.mobile-card {
+  width: min(94vw, 24rem) !important;
+}
+
+@media (min-width: 768px) {
+  .testimonial-card {
+    max-width: 22rem !important;
+  }
+}
+
+.testimonial-img {
+  width: 5rem!important;
+  height: 5rem !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+}
+
+.custom-indicators [data-bs-target] {
+  width: 0.7rem !important;
+  height: 0.7rem !important;
+  border-radius: 50% !important;
+  background-color: transparent !important;
+  border: 1.5px solid #8EADD5 !important;
+  opacity: 1 !important;
+  margin: 0 0.4rem !important;
+}
+
+.custom-indicators .active {
+  background-color: #8EADD5 !important;
+  border-color: #8EADD5 !important;
+}
+
+nav{
+  position: relative;
+  overflow: hidden;
+}
+.hero-glow{
+  position: absolute;
+  width: 679px;
+  height: 679px;
+  top: -324px;
+  left: -221px;
+  border-radius: 50%;
+  background-color: rgba(142, 173, 213, 0.24);
+  filter: blur(306px);
+  pointer-events: none;
+  z-index: 0;
+
+}
+@media (max-width: 767px){
+  .hero-glow{
+    width: 449px;
+    height: 449px;
+    top: -207px;
+    left: -201px;
+  }
+}
+
+.lee{
+  position: relative;
+  overflow: hidden;
+}
